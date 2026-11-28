@@ -113,3 +113,55 @@ body{
     text-decoration:none;
     margin:0 8px;
 }
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-badge{
+    background:#1e293b;
+    color:#38bdf8;
+    padding:8px 15px;
+    border-radius:25px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+.hero-title{
+    font-size:5rem;
+    font-weight:800;
+    line-height:1;
+}
+
+.hero-subtitle{
+    color:#38bdf8;
+    margin:20px 0;
+}
+
+.hero-text{
+    color:#cbd5e1;
+    font-size:1.1rem;
+    max-width:500px;
+}
+
+.hero-image{
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+.hero-stats{
+    display:flex;
+    gap:40px;
+}
+
+.hero-stats h3{
+    color:#38bdf8;
+    margin:0;
+}
+
+.hero-stats p{
+    margin:0;
+    color:#cbd5e1;
+}
