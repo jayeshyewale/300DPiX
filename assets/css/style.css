@@ -31,3 +31,27 @@ object-fit:cover;
 footer{
 background:#111827;
 }
+
+.navbar {
+    background: #111827 !important;
+    border-bottom: 1px solid #334155;
+}
+
+.navbar-brand {
+    color: #38bdf8 !important;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+.nav-link.active {
+    color: #38bdf8 !important;
+    font-weight: 600;
+}
